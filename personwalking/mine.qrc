@@ -1,0 +1,6 @@
+<RCC>
+	<qresource prefix="/Img">
+		<file>pawn store.png</file>
+		<file>human.jpg</file>
+	</qresource>
+</RCC>

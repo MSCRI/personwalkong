@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+	<class>MainWindowPerson</class>
+	<widget class="QMainWindow" name="MainWindowPerson">
+		<property name="geometry">
+			<rect>
+				<x>0</x>
+				<y>0</y>
+				<width>900</width>
+				<height>600</height>
+			</rect>
+		</property>
+		<property name="windowTitle">
+			<string>MainWindowPerson</string>
+		</property>
+		<widget class="QWidget" name="centralwidget">
+			<widget class="QGraphicsView" name="Background">
+				<property name="geometry">
+					<rect>
+						<x>0</x>
+						<y>70</y>
+						<width>891</width>
+						<height>471</height>
+					</rect>
+				</property>
+			</widget>
+			<widget class="QPushButton" name="pushButtonStart">
+				<property name="geometry">
+					<rect>
+						<x>10</x>
+						<y>0</y>
+						<width>100</width>
+						<height>32</height>
+					</rect>
+				</property>
+				<property name="text">
+					<string>Start</string>
+				</property>
+			</widget>
+			<widget class="QPushButton" name="pushButtonStop">
+				<property name="geometry">
+					<rect>
+						<x>790</x>
+						<y>0</y>
+						<width>100</width>
+						<height>32</height>
+					</rect>
+				</property>
+				<property name="text">
+					<string>Stop</string>
+				</property>
+			</widget>
+			<widget class="QPushButton" name="PushPerson">
+				<property name="geometry">
+					<rect>
+						<x>70</x>
+						<y>380</y>
+						<width>50</width>
+						<height>100</height>
+					</rect>
+				</property>
+				<property name="text">
+					<string/>
+				</property>
+				<property name="flat">
+					<bool>true</bool>
+				</property>
+			</widget>
+			<widget class="QLineEdit" name="lineEditAccel">
+				<property name="geometry">
+					<rect>
+						<x>320</x>
+						<y>5</y>
+						<width>61</width>
+						<height>21</height>
+					</rect>
+				</property>
+				<property name="text">
+					<string>1</string>
+				</property>
+			</widget>
+			<widget class="QLabel" name="label">
+				<property name="geometry">
+					<rect>
+						<x>230</x>
+						<y>7</y>
+						<width>81</width>
+						<height>16</height>
+					</rect>
+				</property>
+				<property name="text">
+					<string>Acceleration</string>
+				</property>
+			</widget>
+			<widget class="QLabel" name="label_2">
+				<property name="geometry">
+					<rect>
+						<x>410</x>
+						<y>7</y>
+						<width>91</width>
+						<height>16</height>
+					</rect>
+				</property>
+				<property name="text">
+					<string>Max Speed</string>
+				</property>
+			</widget>
+			<widget class="QLineEdit" name="lineEditMaxSpeed">
+				<property name="geometry">
+					<rect>
+						<x>500</x>
+						<y>5</y>
+						<width>113</width>
+						<height>21</height>
+					</rect>
+				</property>
+				<property name="text">
+					<string>20</string>
+				</property>
+			</widget>
+		</widget>
+		<widget class="QMenuBar" name="menubar">
+			<property name="geometry">
+				<rect>
+					<x>0</x>
+					<y>0</y>
+					<width>900</width>
+					<height>24</height>
+				</rect>
+			</property>
+		</widget>
+		<widget class="QStatusBar" name="statusbar"/>
+	</widget>
+	<resources/>
+	<connections/>
+</ui>
